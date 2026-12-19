@@ -14,6 +14,8 @@ const pageClass = Astro.url.pathname.slice(base.length).replace(/^\//, '').repla
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href={`${base}/favicon.ico?v=2`} sizes="16x16 32x32 48x48">
+<link rel="icon" href={`${base}/favicon.svg?v=2`} type="image/svg+xml" sizes="any">
 <title>Super Diva 적우</title>
 
 <script is:inline src={`${base}/scripts/jquery-3.3.1.min.js`}></script>
